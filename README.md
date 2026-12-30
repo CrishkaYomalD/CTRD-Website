@@ -1,32 +1,104 @@
-# NTC R&D Hub
+# Research & Development Management Hub
 
-i want to build a website for the research and development department of national transport comission of sri lanka this is there main web page link, https://www.ntc.gov.lk/ later i want to link it to this and its made using php so lets use php for convinience
+**A Full-Stack Institutional Research, Project Collaboration and Knowledge Management Platform.**
 
-This project was built with [Lovable](https://lovable.dev).
+<p align="center">
+  <img src="src/assets/ctrd-logo.jpeg" alt="Project Logo" width="150" />
+</p>
 
-**Live app**: https://transport-innovate-hub.lovable.app
+<p align="center">
+  <b>Research Collaboration • Project Management • Knowledge Dissemination • Digital Administration</b>
+</p>
 
-## Build with Lovable
+---
 
-Continue developing this project in the [Lovable editor](https://lovable.dev/projects/c6ec1fce-1a38-4ce1-9a38-009b234beeb3).
+## Overview
 
-- **Ship faster**: describe what you want to build and Lovable handles the code.
-- **Stay in sync**: every change made in Lovable is committed straight to this repository.
-- **Full ownership**: this code is yours. Push to `main` on GitHub and your changes sync back into Lovable, ready for your next prompt.
+The Research & Development Management Hub is a full-stack web application independently developed as a software engineering initiative inspired by my internship experience at the National Transport Commission (NTC).
 
-## Development
+During my internship, I gained exposure to institutional research activities, project coordination, transport-related data management and the importance of effective knowledge dissemination.
 
-Prefer working locally? You need Node.js and npm — [install with nvm](https://github.com/nvm-sh/nvm#installing-and-updating).
+Inspired by these experiences, I developed this platform to explore how modern web technologies can be used to streamline research administration, facilitate project collaboration and centralise institutional knowledge management.
 
-```sh
-git clone <this-repository-url>
-cd <repository-name>
-npm i
-npm run dev
-```
+The platform combines a public-facing website with a secure administrator dashboard, providing functionality for project submissions, document management, publication management, news updates and dynamic website content administration.
 
-### Supabase content management
+This project demonstrates the practical application of full-stack development, database design, authentication, cloud storage and role-based access control.
 
-Apply the content-management migration in `supabase/migrations` before using `/admin` (for example, run `npx supabase db push` from a linked Supabase project or apply the migration through the Supabase SQL editor). The migration creates the NTC content tables, the three content buckets, and their row-level security policies. It does not change the project-submission policies or attachment bucket.
+## Project Objectives
 
-Administrators sign in at `/admin` with their existing Supabase Auth account. Grant access by setting the user's server-managed `app_metadata` to include `"role": "admin"` (or `"roles": ["admin"]`) in the Supabase Dashboard; do not use editable `user_metadata` for authorization. Sign out and back in after changing the role so the JWT is refreshed. No service-role key is used by the browser.
+- Develop a centralised platform for research and development activities.
+- Facilitate internal, external and collaborative project submissions.
+- Simplify research document and publication management.
+- Improve the accessibility of institutional knowledge.
+- Provide administrators with a centralised content management interface.
+- Apply modern software engineering practices to solve real-world institutional workflow challenges.
+
+## Key Features
+
+### Public Website
+- Responsive institutional website.
+- Research and development information.
+- Project submission portals.
+- Publication browsing.
+- News and announcements.
+- Knowledge dissemination facilities.
+
+### Project Submission Management
+- Collaboration project submissions.
+- Internal project submissions.
+- External project submissions.
+- Project descriptions and objectives.
+- Institution and contact information.
+- Project timelines and status.
+- Supporting PDF attachments.
+
+### Administrator Dashboard
+- Secure administrator authentication.
+- Project submission management.
+- Document upload and management.
+- Publication management.
+- News and announcement management.
+- Dynamic homepage content management.
+- File storage and retrieval.
+
+### Publication Management
+- Research papers.
+- Technical reports.
+- Policy briefs.
+- Working papers.
+- Annual reports.
+- Publication categorisation and status management.
+
+### News and Announcements
+- Institutional announcements.
+- Events.
+- Notices.
+- Publication updates.
+- Cover image management.
+
+## Technology Stack
+
+| Layer | Technologies |
+|---|---|
+| Frontend | React, TypeScript |
+| Build Tool | Vite |
+| Routing | TanStack Router |
+| UI Components | shadcn/ui, Radix UI |
+| Styling | Tailwind CSS |
+| Backend Services | Supabase |
+| Database | PostgreSQL |
+| Authentication | Supabase Auth |
+| File Storage | Supabase Storage |
+| Database Migrations | SQL, Drizzle |
+| Version Control | Git, GitHub |
+
+## Development Background
+
+This project was inspired by my internship exposure to research coordination, institutional workflows and digital platform requirements at the National Transport Commission.
+
+It was independently developed to demonstrate how those observations could be translated into a practical software solution.
+
+The implementation and technical decisions are part of my personal software engineering development work.
+
+**Project status:** Independently developed portfolio project.
+
